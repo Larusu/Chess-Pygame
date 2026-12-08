@@ -160,8 +160,8 @@ Finished at 4/12/2026;21:00
 Finished at 4/15/2026;14:22
 
 ## Phase 5 — Special Rules
-- [ ] Pawn: en passant, promotion
-- [ ] King & Rook: castling
+- [x] Pawn: en passant, promotion
+- [x] King & Rook: castling
 - [ ] Check detection
 - [ ] Checkmate & stalemate detection
 
