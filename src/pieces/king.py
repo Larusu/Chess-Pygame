@@ -1,7 +1,7 @@
 import pygame
 
-from ..utils.utilities import load_image
-from .piece import Piece
+from pieces.piece import Piece
+from utils.utilities import load_image
 
 
 class King(Piece):

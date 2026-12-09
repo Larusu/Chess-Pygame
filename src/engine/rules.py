@@ -1,7 +1,7 @@
-from ..pieces.king import King
-from ..pieces.pawn import Pawn
-from ..pieces.piece import Piece
-from .board import Board
+from engine.board import Board
+from pieces.king import King
+from pieces.pawn import Pawn
+from pieces.piece import Piece
 
 
 def get_valid_moves(piece: Piece, board: Board, fen_str: str = "") -> list:

@@ -1,8 +1,8 @@
 import pygame
 
-from ..gui.config import SQUARE_SIZE
-from ..utils.utilities import load_image
-from .piece import Piece
+from gui.config import SQUARE_SIZE
+from pieces.piece import Piece
+from utils.utilities import load_image
 
 
 class Rook(Piece):

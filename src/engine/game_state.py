@@ -1,9 +1,5 @@
-from ..pieces.king import King
-from ..pieces.pawn import Pawn
-from ..pieces.piece import Piece
-from ..pieces.rook import Rook
-from .board import Board
-from .rules import (
+from engine.board import Board
+from engine.rules import (
     algebraic_to_coords,
     get_castle_move,
     get_enemy_at,
@@ -11,6 +7,10 @@ from .rules import (
     get_valid_moves,
     is_en_passant_target,
 )
+from pieces.king import King
+from pieces.pawn import Pawn
+from pieces.piece import Piece
+from pieces.rook import Rook
 
 
 class GameState:

@@ -1,9 +1,9 @@
 from pygame import SRCALPHA, Rect, Surface, draw, font, sprite
 
-from ..engine.game_state import GameState
-from ..pieces.piece import Piece
-from ..utils.utilities import get_font_path
-from .config import BOARD_COLORS, OFFSET, SQUARE_SIZE
+from engine.game_state import GameState
+from gui.config import BOARD_COLORS, OFFSET, SQUARE_SIZE
+from pieces.piece import Piece
+from utils.utilities import get_font_path
 
 
 class BoardView:

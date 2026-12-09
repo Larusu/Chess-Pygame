@@ -36,11 +36,10 @@ pip install pygame-ce
 
 ### Run
 
-Because the project uses package-relative imports, run it as a module from the **parent directory** of `chess_pygame`:
+From the project root directory:
 
 ```bash
-cd ..
-python -m chess_pygame
+python src
 ```
 
 ## TODO

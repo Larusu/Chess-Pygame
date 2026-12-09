@@ -1,7 +1,7 @@
 import pygame
 
-from .board_view import BoardView
-from .config import BACKGROUND_COLOR, BOARD_SIZE
+from gui.board_view import BoardView
+from gui.config import BACKGROUND_COLOR, BOARD_SIZE
 
 MAX_HEIGHT = BOARD_SIZE
 MAX_WIDTH = BOARD_SIZE
