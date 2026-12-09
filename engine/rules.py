@@ -1,7 +1,8 @@
-from ..pieces.pawn import Pawn
 from ..pieces.king import King
+from ..pieces.pawn import Pawn
 from ..pieces.piece import Piece
 from .board import Board
+
 
 def get_valid_moves(piece: Piece, board: Board, fen_str: str = "") -> list:
     move_paths = piece.generate_possible_moves()

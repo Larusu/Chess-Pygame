@@ -1,7 +1,9 @@
 import pygame
-from .piece import Piece
-from ..utils.utilities import load_image
+
 from ..gui.config import SQUARE_SIZE
+from ..utils.utilities import load_image
+from .piece import Piece
+
 
 class Rook(Piece):
     def __init__(self, color, x, y):

@@ -1,5 +1,6 @@
 from .gui.game import run
 
+
 def main():
     run()
 

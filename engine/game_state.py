@@ -1,10 +1,17 @@
-from .board import Board
-from ..pieces.piece import Piece
-from ..pieces.pawn import Pawn
 from ..pieces.king import King
+from ..pieces.pawn import Pawn
+from ..pieces.piece import Piece
 from ..pieces.rook import Rook
-from .rules import get_valid_moves, get_enemy_at, is_en_passant_target, \
-algebraic_to_coords, get_castle_move, get_piece_valid_takes
+from .board import Board
+from .rules import (
+    algebraic_to_coords,
+    get_castle_move,
+    get_enemy_at,
+    get_piece_valid_takes,
+    get_valid_moves,
+    is_en_passant_target,
+)
+
 
 class GameState:
     def __init__(self):

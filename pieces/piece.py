@@ -1,15 +1,17 @@
 # piece.py is an interface class
-import pygame
 from abc import ABC, abstractmethod
+
+import pygame
+
 
 class Piece(pygame.sprite.Sprite, ABC):
     def __init__(self, color, x, y):
         super().__init__()
         self.color = color
         self.image, self.rect = self.load_piece_image()
-        self.file = x        # board x-position (0-7) = (a-h)
-        self.rank = y        # board y-position (0-7) = (1-8)
-        self.max_step = 7    # how long piece can move to board
+        self.file =       x  # board x-position (0-7) = (a-h)
+        self.rank =       y  # board y-position (0-7) = (1-8)
+        self.max_step =   7  # how long piece can move to board
         self.move_count = 0  # tracks piece movement
 
     def draw(self, screen):

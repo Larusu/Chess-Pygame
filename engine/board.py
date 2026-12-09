@@ -1,10 +1,11 @@
-from ..pieces.piece import Piece
-from ..pieces.pawn import Pawn
-from ..pieces.rook import Rook
-from ..pieces.knight import Knight
 from ..pieces.bishop import Bishop
-from ..pieces.queen import Queen
 from ..pieces.king import King
+from ..pieces.knight import Knight
+from ..pieces.pawn import Pawn
+from ..pieces.piece import Piece
+from ..pieces.queen import Queen
+from ..pieces.rook import Rook
+
 
 class Board:
     def __init__(self, fen_string):
@@ -14,18 +15,18 @@ class Board:
 
     def _assign_piece(self, row: str, rowCount: int):
         piece_map = {
-            "p": (Pawn, "black", 'p'),
-            "r": (Rook, "black", 'r'),
+            "p": (Pawn,   "black", 'p'),
+            "r": (Rook,   "black", 'r'),
             "n": (Knight, "black", 'n'),
             "b": (Bishop, "black", 'b'),
-            "q": (Queen, "black", 'q'),
-            "k": (King, "black", 'k'),
-            "P": (Pawn, "white", 'P'),
-            "R": (Rook, "white", 'R'),
+            "q": (Queen,  "black", 'q'),
+            "k": (King,   "black", 'k'),
+            "P": (Pawn,   "white", 'P'),
+            "R": (Rook,   "white", 'R'),
             "N": (Knight, "white", 'N'),
             "B": (Bishop, "white", 'B'),
-            "Q": (Queen, "white", 'Q'),
-            "K": (King, "white", 'K'),
+            "Q": (Queen,  "white", 'Q'),
+            "K": (King,   "white", 'K'),
         }
 
         col = 0

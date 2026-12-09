@@ -1,6 +1,7 @@
 import pygame
-from .board_view import BoardView 
-from .config import BOARD_SIZE, BACKGROUND_COLOR
+
+from .board_view import BoardView
+from .config import BACKGROUND_COLOR, BOARD_SIZE
 
 MAX_HEIGHT = BOARD_SIZE
 MAX_WIDTH = BOARD_SIZE
@@ -33,11 +34,10 @@ def run():
         clock.tick(60)
 
         for event in pygame.event.get():
-            if event.type == pygame.QUIT:
-                running = False
-
-            elif (event.type == pygame.KEYDOWN
-                and event.key == pygame.K_ESCAPE):
+            if event.type   == pygame.QUIT or (
+                 event.type == pygame.KEYDOWN and 
+                 event.key  == pygame.K_ESCAPE
+                 ):
                 running = False
 
             if event.type == pygame.MOUSEBUTTONDOWN:
@@ -47,13 +47,11 @@ def run():
                 elif event.button == 3:
                     board_view.handle_right_click(event.pos)
             
-            if event.type == pygame.MOUSEBUTTONUP:
-                if event.button == 1:
-                    board_view.handle_mouse_up()
+            if event.type == pygame.MOUSEBUTTONUP and event.button == 1:
+                board_view.handle_mouse_up()
 
-            if event.type == pygame.MOUSEMOTION:
-                if event.buttons[0]:
-                    board_view.handle_dragging(event.pos) 
+            if event.type == pygame.MOUSEMOTION and event.buttons[0]:
+                board_view.handle_dragging(event.pos) 
 
         screen.blit(background, (0, 0))
         screen.blit(board, (0, 0))

@@ -1,1 +1,1 @@
-from .utilities import load_image, get_font_path
+from .utilities import get_font_path, load_image

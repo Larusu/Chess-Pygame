@@ -1,8 +1,10 @@
-from pygame import Rect, draw, Surface, font, SRCALPHA, sprite
-from ..utils.utilities import get_font_path
+from pygame import SRCALPHA, Rect, Surface, draw, font, sprite
+
 from ..engine.game_state import GameState
 from ..pieces.piece import Piece
-from .config import SQUARE_SIZE, OFFSET, BOARD_COLORS
+from ..utils.utilities import get_font_path
+from .config import BOARD_COLORS, OFFSET, SQUARE_SIZE
+
 
 class BoardView:
     def __init__(self):
@@ -10,23 +12,23 @@ class BoardView:
         self.board_state = GameState() 
 
         # Global settings pulled from config
-        self.offset = OFFSET              # margin/border around the board
-        self.square_size = SQUARE_SIZE    # size of each square
+        self.offset       = OFFSET              # margin/border around the board
+        self.square_size  = SQUARE_SIZE    # size of each square
         self.board_colors = BOARD_COLORS  # dictionary of board_colors
 
         # Local settings
         self.size_of_board = (self.square_size * 8) + (self.offset * 2)
-        self.font_path = get_font_path("AGENCYR.TTF")
-        self.font_size = 15
+        self.font_path     = get_font_path("AGENCYR.TTF")
+        self.font_size     = 15
 
         # pygame vars
-        self.squares = [[Rect() for _ in range(8)] for _ in range(8)]
-        self.pieces = sprite.Group()
+        self.squares               = [[Rect() for _ in range(8)] for _ in range(8)]
+        self.pieces                = sprite.Group()
         self.selected_piece : Piece | None = None  # for left click
-        self.highlight = None
-        self.annotation = None      # for right click
-        self.annotation_list = []   # to store the annotation
-        self.drag = False
+        self.highlight             = None
+        self.annotation            = None      # for right click
+        self.annotation_list       = []   # to store the annotation
+        self.drag                  = False
         self.available_moves: list = []
 
         # iniatilize variables

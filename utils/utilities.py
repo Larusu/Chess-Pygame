@@ -1,6 +1,8 @@
-import pygame
-from ..gui.config import SQUARE_SIZE 
 from pathlib import Path
+
+import pygame
+
+from ..gui.config import SQUARE_SIZE
 
 assets_dir = Path(__file__).parent.parent.absolute() / "assets"
 
