@@ -27,7 +27,7 @@ class Pawn(Piece):
             new_y = (1 * y) + self.rank
             
             if (new_x < 0 or new_x > 7) or (new_y < 0 or new_y > 7):
-                break
+                continue
 
             takes.append((new_x, new_y))
 
